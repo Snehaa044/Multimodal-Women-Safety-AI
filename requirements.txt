@@ -1,0 +1,21 @@
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn
+scikit-image
+opencv-python
+librosa
+torch>=1.12
+torchaudio
+torchvision
+yacs
+tqdm
+ultralytics   # for YOLOv8 (video detection)
+pillow
+soundfile
+streamlit
+fastapi
+uvicorn
+python-multipart
+requests
